@@ -37,3 +37,7 @@ Para repetir a carga:
 ## Link da entrega
 
 https://github.com/rodrigobragagnolo-creator/Analise_de_dados_SIASUS
+
+## Dados Baixados
+
+https://github.com/rodrigobragagnolo-creator/Analise_de_dados_SIASUS/releases/tag/DADOS_SUS
